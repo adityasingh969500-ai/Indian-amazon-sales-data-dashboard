@@ -27,7 +27,9 @@ Reviewed missing values, duplicate records, column names, data types and date in
 The Excel dashboard includes KPI cards, charts and filters for exploring sales and business performance.
 
 <!-- Add your dashboard screenshot to the repository and replace dashboard.png below with its exact file name. -->
-![Amazon India Sales Dashboard](dashboard.png)
+## 5. Dashboard Preview
+
+![Amazon India Sales Dashboard](screenshots/dashboard.png)
 
 ## 6. Key Findings
 - **Total Sales:** ₹15,57,89,893.89
